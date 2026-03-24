@@ -1,0 +1,72 @@
+[
+  {
+    "city": "Vancouver",
+    "country": "Canada",
+    "bestSeason": "Spring,Summer and Fall",
+    "mustVisit": "Gastown",
+    "stayDays": "3-5 days"
+  },
+  {
+    "city": "Banff",
+    "country": "Canada",
+    "bestSeason": "Summer and Fall",
+    "mustVisit": "Louise Lake",
+    "stayDays": "5-10 days"
+  },
+  {
+    "city": "Whistler",
+    "country": "Canada",
+    "bestSeason": "Winter",
+    "mustVisit": "Whistler Blackcomb",
+    "stayDays": "2-3 days"
+  },
+  {
+    "city": "Victoria",
+    "country": "Canada",
+    "bestSeason": "Summer and Fall",
+    "mustVisit": "Sannich Inlet",
+    "stayDays": "2-3 days"
+  },
+  {
+    "city": "Kelowna",
+    "country": "Canada",
+    "bestSeason": "Summer and Fall",
+    "mustVisit": "Winnerys Tours",
+    "stayDays": "2-3 days"
+  },
+  {
+    "city": "Manning Park",
+    "country": "Canada",
+    "bestSeason": "Spring and Summer",
+    "mustVisit": "Mushroom picking",
+    "stayDays": "1 day"
+  },
+  {
+    "city": "Seattle",
+    "country": "USA",
+    "bestSeason": "Spring,Summer and Fall",
+    "mustVisit": "Mount Rainier National Park",
+    "stayDays": "1-2 days"
+  },
+  {
+    "city": "Sanfrancisco",
+    "country": "USA",
+    "bestSeason": "Spring,Summer and Fall",
+    "mustVisit": "Napava Valley",
+    "stayDays": "1-2 days"
+  },
+  {
+    "city": "Las Vegas",
+    "country": "USA",
+    "bestSeason": "Spring,Summer and Fall",
+    "mustVisit": "Grand Canyon South Rim",
+    "stayDays": "1-2 days"
+  },
+  {
+    "city": "Los Angeles",
+    "country": "USA",
+    "bestSeason": "Summer and Fall",
+    "mustVisit": "Disneyland",
+    "stayDays": "1-2 days"
+  }
+]
